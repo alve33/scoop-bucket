@@ -1,16 +1,16 @@
 {
-    "version": "1.0.0",
-    "description": "Fast, native Windows 11 download manager with multi-connection acceleration and HLS/DASH stream capture.",
+    "version": "2.2.2",
+    "description": "Fast, native Windows 10/11 download manager with multi-connection acceleration and HLS/DASH stream capture.",
     "homepage": "https://github.com/alve33/Radium-Download-Manager",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v1.0.0/Radium-v1.0.0-Windows-x64-Full.zip",
-            "hash": "489ae48f8114e4135176fe9561159c7424abc797b37175ef58ab8e665e63e39f"
+            "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v2.2.2/Radium-v2.2.2-Windows-x64-Full.zip",
+            "hash": "1000ce0503bca15aa3243a2492c0870ff7f55425f7a497f14113ee3e40c559e7"
         },
         "arm64": {
-            "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v1.0.0/Radium-v1.0.0-Windows-ARM64-Full.zip",
-            "hash": "147b1e11515adb9ff5cc7309ce568ec3f1a6b281bae29b62239be4f4dccc00d5"
+            "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v2.2.2/Radium-v2.2.2-Windows-ARM64-Full.zip",
+            "hash": "b367e5f4c0e1cd5238e62e349d2f0d9ae2dbab3b4c63966761fba7790046d0a9"
         }
     },
     "bin": "radium.exe",
@@ -24,10 +24,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v$version/Radium-v$version-Windows-x64-Full.zip"
+                "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v\\/Radium-v\\-Windows-x64-Full.zip"
             },
             "arm64": {
-                "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v$version/Radium-v$version-Windows-ARM64-Full.zip"
+                "url": "https://github.com/alve33/Radium-Download-Manager/releases/download/v\\/Radium-v\\-Windows-ARM64-Full.zip"
             }
         }
     }
